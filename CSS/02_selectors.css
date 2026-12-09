@@ -1,0 +1,44 @@
+
+/* CSS PROGRAM 2: CSS SELECTORS */
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+/* Class Selector */
+.heading {
+    color: green;
+    font-size: 25px;
+}
+
+/* ID Selector */
+#description {
+    color: red;
+    font-size: 18px;
+}
+
+/* Group Selector */
+h2, p {
+    font-family: Arial, sans-serif;
+}
+
+/* Descendant Selector */
+div p {
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+/* Hover Selector */
+button:hover {
+    background-color: darkblue;
+    color: white;
+}
