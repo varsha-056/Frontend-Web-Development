@@ -1,0 +1,38 @@
+
+/* CSS PROGRAM 1: BASIC STYLING */
+
+/* Body Styling */
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Heading Styling */
+h1 {
+    color: darkblue;
+    font-size: 36px;
+}
+
+/* Subheading Styling */
+h2 {
+    color: darkgreen;
+    font-size: 25px;
+}
+
+/* Paragraph Styling */
+p {
+    color: black;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Button Styling */
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
