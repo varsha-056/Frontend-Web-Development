@@ -1,0 +1,33 @@
+/* CSS PROGRAM 4: CSS BOX MODEL */
+
+/* Basic Box */
+.box {
+    width: 300px;
+    height: 150px;
+    background-color: lightblue;
+
+    /* Inner spacing */
+    padding: 20px;
+
+    /* Border */
+    border: 3px solid blue;
+
+    /* Outer spacing */
+    margin: 30px;
+}
+
+/* Box with Different Borders */
+.box2 {
+    width: 250px;
+    padding: 15px;
+    border: 2px dashed green;
+    margin: 20px;
+}
+
+/* Rounded Box */
+.box3 {
+    width: 200px;
+    padding: 25px;
+    background-color: lightyellow;
+    border-radius: 15px;
+}
